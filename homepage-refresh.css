@@ -74,6 +74,8 @@ h3{font-size:1.3rem}
 
 /* Match the homepage quote action to the visitor's screen. */
 .quote-mobile{display:none}
+.quote-desktop .actions{display:grid;grid-template-columns:repeat(2,max-content)}
+.quote-desktop .actions .primary{grid-column:1/-1;justify-self:start}
 .quote-address{color:var(--muted);font-size:.9rem;margin:-.65rem 0 0;overflow-wrap:anywhere}
 .quote-address span{color:var(--text);user-select:all}
 @media(max-width:760px){
