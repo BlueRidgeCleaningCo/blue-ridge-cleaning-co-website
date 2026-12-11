@@ -101,3 +101,11 @@ h3{font-size:1.3rem}
  .main-nav a:hover,.main-nav a:active{background:#213552;border-color:#68a9f5;text-decoration:none;color:#fff}
  .main-nav a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 }
+
+/* Desktop navigation buttons. */
+@media(min-width:761px){
+ .main-nav{gap:.45rem}
+ .main-nav a{justify-content:center;border:1px solid #394d6b;border-radius:9px;background:#182235;padding:.52rem .76rem;font-size:.85rem;font-weight:680;white-space:nowrap;color:#eaf3ff}
+ .main-nav a:hover,.main-nav a:active{border-color:#68a9f5;background:#213552;color:#fff;text-decoration:none}
+ .main-nav a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+}
