@@ -71,3 +71,12 @@ h3{font-size:1.3rem}
  .site-footer p{flex:1 0 100%}
 }
 @media(max-width:350px){.main-nav{column-gap:0}.main-nav a{font-size:.77rem;padding-inline:.28rem}.brand img{width:123px}}
+
+/* Match the homepage quote action to the visitor's screen. */
+.quote-mobile{display:none}
+.quote-address{color:var(--muted);font-size:.9rem;margin:-.65rem 0 0;overflow-wrap:anywhere}
+.quote-address span{color:var(--text);user-select:all}
+@media(max-width:760px){
+ .quote-desktop{display:none}
+ .quote-mobile{display:block}
+}
