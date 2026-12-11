@@ -93,3 +93,11 @@ h3{font-size:1.3rem}
 .site-footer .social-tiktok{background:#10141b}
 .site-footer .social-tile:hover{color:#fff;filter:brightness(1.17)}
 .site-footer .social-tile:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+
+/* Give the four homepage shortcuts distinct touch targets on phones. */
+@media(max-width:760px){
+ .main-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;padding-block:.65rem .25rem;margin-top:.2rem}
+ .main-nav a{justify-content:center;min-height:44px;padding:.5rem .6rem;border:1px solid #394d6b;border-radius:10px;background:#182235;color:#eaf3ff;text-align:center;font-weight:700;font-size:.86rem;line-height:1.2}
+ .main-nav a:hover,.main-nav a:active{background:#213552;border-color:#68a9f5;text-decoration:none;color:#fff}
+ .main-nav a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+}
