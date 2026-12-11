@@ -86,3 +86,10 @@ h3{font-size:1.3rem}
 .footer-social{display:flex;flex:1 0 100%;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.65rem}
 .footer-social span{color:var(--muted);font-size:.88rem;font-weight:650;margin-right:.2rem}
 @media(max-width:760px){.footer-social span{flex-basis:100%}}
+
+.site-footer .social-tile{width:46px;height:46px;min-height:46px;flex:none;justify-content:center;padding:0;border-radius:10px;color:#fff}
+.site-footer .social-facebook{background:#1877f2}
+.site-footer .social-instagram{background:linear-gradient(145deg,#7445cf,#a52b71 65%,#b04a35)}
+.site-footer .social-tiktok{background:#10141b}
+.site-footer .social-tile:hover{color:#fff;filter:brightness(1.17)}
+.site-footer .social-tile:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
