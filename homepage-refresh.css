@@ -82,3 +82,7 @@ h3{font-size:1.3rem}
  .quote-desktop{display:none}
  .quote-mobile{display:block}
 }
+
+.footer-social{display:flex;flex:1 0 100%;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.65rem}
+.footer-social span{color:var(--muted);font-size:.88rem;font-weight:650;margin-right:.2rem}
+@media(max-width:760px){.footer-social span{flex-basis:100%}}
